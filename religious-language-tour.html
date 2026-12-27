@@ -157,6 +157,12 @@ details.resp summary{cursor:pointer}
 /* Cream panels with espresso text */
 .panel,.card,.tabs button,.tile.sm,.soon,.tuition{--fg:#3b2a20;--muted:#6e5a4c;color:#3b2a20}
 .tile.sm h2{color:#3b2a20}
+.vcard{border-top-color:var(--tint)}
+.vcard .vt{font-weight:600;margin:0 0 10px;font-size:1rem}
+.vcard .vf{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;margin:0 0 10px}
+.vcard video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vcard p{font-size:.92rem;margin:0 0 8px}
+.vcard .ai{font-size:.8rem;color:var(--muted);margin:0}
 </style>
 <script>if(window.parent!==window)document.documentElement.classList.add("embedded");</script>
 
@@ -339,6 +345,7 @@ details.resp summary{cursor:pointer}
 </div>
 <aside>
   <div class="card"><h4>Key terms</h4><dl><dt>Falsification principle</dt><dd>A meaningful assertion must rule out some possible state of affairs.</dd><dt>Death by a thousand qualifications</dt><dd>A claim qualified until it asserts nothing.</dd><dt>Criterion of demarcation</dt><dd>Popper’s test for distinguishing science from non-science.</dd></dl></div>
+  <div class="card vcard"><h4>Watch the video</h4><p class="vt">The Falsification Symposium</p><div class="vf"><video controls preload="none" playsinline poster="img/falsification-symposium-poster.jpg" aria-label="Video: The Falsification Symposium"><source src="media/falsification-symposium.mp4" type="video/mp4">Your browser cannot play this video.</video></div><p>An 8-minute overview of the University debate: verification and falsification as tests of meaning, and the replies to Flew’s challenge, including Hare’s bliks.</p><p class="ai">Made with an AI tool (Gemini Notebook), so check any detail against the notes on this page.</p></div>
 </aside></div>
 </template>
 
